@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 1.59.0 — 2026-11-30
+Versió 01.59.00
+
 ## 01.58.00 — 2026-11-28
 Versió tancada 01.58: un partit una retransmissió, actes i alineacions dels partits acabats, estadístiques a la imatge del resultat, i actualitzacions per canals.
 
