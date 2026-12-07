@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 1.61.0 — 2026-12-07
+01.61.00 per a tothom: tornejos, La meva Pili, vídeos de l'equip, plantilles només dels equips admesos, comprovació en segon pla, 1 set a 25 i manual actualitzat
+
 ## 1.60.0 — 2026-12-03
 Manual actualitzat amb totes les novetats: respostes als comentaris (també al web), botiga de la Pili, càpsula del temps, sons del DJ, vídeos d'entrada nous (Reis i Carnestoltes) i més.
 
