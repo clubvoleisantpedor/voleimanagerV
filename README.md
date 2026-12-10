@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 1.63.0 — 2026-12-10
+Versió 01.63.00: pestanya Club nova (Pendent per a tu, dreceres, Participa), càmeres del club, mode càmera amb QR, comprovació abans d'emetre, títol i capítols a YouTube, Torna a veure el partit, manual actualitzat
+
 ## 1.62.0 — 2026-12-09
 Versió 01.62.00: vídeo en directe a YouTube (enllaç automàtic, còpia al mòbil, continua en segon pla), marcador en pantalles i des del web, galeria amb carpetes, usuaris reals, cinc intros i manual actualitzat
 
