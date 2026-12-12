@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 1.66.0 — 2026-12-12
+01.66.00: fitxa del rival amb la seva temporada, imatge Prèvia del partit, repte de la setmana a Recepció, insígnies noves i manual al dia
+
 ## 1.65.0 — 2026-12-11
 01.65.00: dia de partit, fitxa i escuts dels rivals, directe de YouTube que es prepara sol, imatge Avui juguem, comentaris amb el teu nom i manual al dia
 
