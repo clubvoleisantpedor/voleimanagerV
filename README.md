@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 1.71.0 — 2026-12-14
+01.71.00: manual al dia, Els meus equips i perfils, gestió d'usuaris, versions del càntic
+
 ## 1.70.0 — 2026-12-14
 01.70.00: manual al dia i novetats per a editors, entrenadors i famílies (perfil per equip)
 
