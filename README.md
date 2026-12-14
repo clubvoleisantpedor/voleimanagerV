@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 1.69.0 — 2026-12-14
+01.69.00: manual al dia i totes les novetats de les últimes proves (jocs, animar els partits, secrets de Nadal)
+
 ## 1.68.0 — 2026-12-12
 01.68.00: el Santpedor sempre de color verd al marcador, cada partit d'avui amb el seu resultat i manual al dia
 
