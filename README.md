@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 01.76.00 — 2026-12-19
+Versió per a tothom: marcador en horitzontal amb números grans i avís de límit abans de retransmetre
+
 ## 01.75.00 — 2026-12-16
 Versió per a tothom: sense avisos de la Pili, recordatori de pausa als jocs, notificacions sense repetir
 
