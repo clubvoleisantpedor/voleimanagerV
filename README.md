@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 01.78.00 — 2026-12-20
+Acta digital dels partits amb anàlisi de cada equip, fitxa del rival, crònica i avís. Directes amb menys missatges, estat a la vista, millors moments i relleu a un altre mòbil. Manual al dia en català, castellà i anglès.
+
 ## 1.77.0 — 2026-12-20
 🛟 Els directes ja no es tallen: si el servidor no respon, continuen per una via de reserva (cal aquesta versió per veure els partits retransmesos des d'un iPhone). 🎙️ Es veu qui retransmet. 🔄 Marcador: estira la llista avall per actualitzar-la. ⏸ Vídeo: cartell de pausa amb el resultat. 🏟️ Pavellons: cercador, ubicacions al mapa i edició de consells. 🔔 Els números i les notificacions marxen de seguida.
 
