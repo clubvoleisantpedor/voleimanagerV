@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 01.79.00 — 2026-12-21
+Abans i després de cada partit, la temporada de cada equip partit a partit amb imatge, tornejos com a imatge i de seguida a l'Agenda, avisos del web puntuals, icones que diuen què són i manual al dia.
+
 ## 01.78.00 — 2026-12-20
 Acta digital dels partits amb anàlisi de cada equip, fitxa del rival, crònica i avís. Directes amb menys missatges, estat a la vista, millors moments i relleu a un altre mòbil. Manual al dia en català, castellà i anglès.
 
