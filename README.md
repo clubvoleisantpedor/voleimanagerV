@@ -3,6 +3,9 @@
 Descarrega l'última versió: [VoleiSantpedor.apk](https://github.com/clubvoleisantpedor/voleimanagerV/raw/main/VoleiSantpedor.apk)
 (les apps instal·lades s'actualitzen soles: avisen en obrir-les).
 
+## 02.01.00 — 2026-12-23
+Versió 2.1 per a tothom amb el manual al dia: Inici mai buit, equips amb foto i capçalera, agenda més neta, Club amb cerca, galeria, tornejos, YouTube i patrocinadors, «No vindré», qui porta el marcador, jocs renovats, eines noves per a entrenadors i junta.
+
 ## 02.00.00 — 2026-12-21
 Versió 2 per a tothom amb el manual al dia: jocs nous amb quatre pestanyes, jocs que s'obren amb les estrelles, repte de tot el club, repta algú, paraula del dia, quiz del club, Platja a dos i mode petits; registre d'accions per persona.
 
